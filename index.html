@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Search Engine</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>Mini Search Engine</h1>
+        <p><strong>Indexed Files:</strong> 5</p>
+
+        <p><strong>Search Algorithm:</strong> HashMap Inverted Index</p>
+
+        <p>Keyword-Based Search Engine using HashMap</p>
+
+    </header>
+
+    <!-- Search Section -->
+
+    <section class="search-box">
+
+        <h2>Search</h2>
+
+        <label>Search Type</label>
+
+        <br><br>
+
+        <input type="radio" name="search" checked> Single Search
+
+        <input type="radio" name="search"> AND Search
+
+        <input type="radio" name="search"> OR Search
+
+        <br><br>
+
+        <input type="text" placeholder="Enter keyword">
+
+        <button>Search</button>
+
+    </section>
+
+    <!-- Result Section -->
+
+    <section class="result">
+
+        <h2>Search Result</h2>
+
+        <p>Results will appear here.</p>
+
+    </section>
+
+    <!-- Project Description -->
+
+    <section class="about">
+
+        <h2>Project Description</h2>
+
+        <p>
+            This project is a keyword-based Mini Search Engine developed in Java.
+            It uses a HashMap to build an inverted index for efficient searching
+            of multiple text files.
+        </p>
+
+    </section>
+
+    <!-- Technologies -->
+
+    <section class="technology">
+
+        <h2>Technologies Used</h2>
+
+        <ul>
+
+            <li>Java</li>
+
+            <li>HashMap</li>
+
+            <li>HashSet</li>
+
+            <li>File Handling</li>
+
+            <li>BufferedReader</li>
+
+            <li>String Processing</li>
+
+        </ul>
+
+    </section>
+
+    <!-- Time Complexity -->
+
+    <section class="complexity">
+
+        <h2>Time Complexity</h2>
+
+        <table>
+
+            <tr>
+
+                <th>Operation</th>
+
+                <th>Complexity</th>
+
+            </tr>
+
+            <tr>
+
+                <td>Build Index</td>
+
+                <td>O(N × M)</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Single Search</td>
+
+                <td>O(1)</td>
+
+            </tr>
+
+            <tr>
+
+                <td>AND Search</td>
+
+                <td>O(k × s)</td>
+
+            </tr>
+
+            <tr>
+
+                <td>OR Search</td>
+
+                <td>O(k)</td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p><strong>Mini Search Engine</strong></p>
+    
+        <p>Built using Java, Spring Boot, HashMap, HTML, CSS and JavaScript</p>
+    
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
